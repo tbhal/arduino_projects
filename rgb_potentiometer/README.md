@@ -31,10 +31,4 @@ Connect the potentiometer's outer terminals to power and ground and wire the LED
 
 ![RGB LED showing blue](poten_blue.jpg)
 
-## Video
-
-The demonstration video, `poten_RGB.mp4`, is available in the local project folder but was not uploaded to GitHub because of its size. Upload it to a video host or GitHub release and add its URL here to share it.
-
-For a version that blends colors instead, see [Smooth RGB Transition](../smooth_transition_rgb/).
-
 [Back to all projects](../README.md)
